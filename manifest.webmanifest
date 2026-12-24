@@ -1,14 +1,20 @@
 {
-  "name": "Briscas Boricuas",
-  "short_name": "Briscas",
-  "description": "Disfruta del clásico juego de briscas puertorriqueñas.",
-  "lang": "es-PR",
-  "id": "./",
-  "start_url": "./index.html",
-  "scope": "./",
-  "display": "standalone",
   "background_color": "#031328",
+  "dir": "ltr",
+  "display": "standalone",
+  "name": "Briscas Boricuas",
+  "orientation": "any",
+  "scope": "/briscas-boricuas/",
+  "short_name": "Briscas",
+  "start_url": "https://maikelpublicaciones.github.io/briscas-boricuas/",
   "theme_color": "#031328",
+  "id": "/briscas-boricuas/",
+  "description": "Disfruta del clásico juego de Briscas Boricuas. Vive la tradición puertorriqueña y demuestra tu habilidad con las cartas.",
+  "lang": "es-PR",
+  "categories": [
+    "entertainment",
+    "games"
+  ],
   "icons": [
     {
       "src": "icon-192.png",
