@@ -1,5 +1,5 @@
-const CACHE='bb-v167'
-const FILES=['index.html','peer.js','manifest.webmanifest','icon-192.png','icon-512.png','apple-touch-icon.png','icon-maskable.png']
+const CACHE='bb-v168'
+const FILES=['index.html','peer.js','baraja-4.js','manifest.webmanifest','icon-192.png','icon-512.png','apple-touch-icon.png','icon-maskable.png']
 self.addEventListener('install',e=>e.waitUntil(caches.open(CACHE).then(c=>c.addAll(FILES)).then(()=>self.skipWaiting())))
 self.addEventListener('activate',e=>e.waitUntil(caches.keys().then(k=>Promise.all(k.filter(n=>n.startsWith('bb-')&&n!==CACHE).map(n=>caches.delete(n)))).then(()=>self.clients.claim())))
 self.addEventListener('fetch',e=>{
