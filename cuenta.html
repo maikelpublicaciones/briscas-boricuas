@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="es-PR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Borrar tu cuenta · Briscas Boricuas</title>
+<style>body{background:#062039;color:#fff8eb;font:17px/1.6 system-ui;margin:auto;max-width:690px;padding:32px 6%}h1,h2{color:#ffda77;line-height:1.15;font-family:Georgia}h2{margin-top:1.6em}a{color:#8ce8db;overflow-wrap:anywhere}header{border-bottom:1px solid #538394;padding-bottom:15px}button{font:600 17px system-ui;padding:12px 20px;border-radius:12px;border:0;background:#c0392b;color:#fff}#g{color-scheme:light;min-height:44px}[hidden]{display:none}</style>
+</head>
+<body>
+<header>BRISCAS BORICUAS · Maikel_Lov3</header>
+<main>
+<h1>Borrar tu cuenta y tus datos</h1>
+<p>Aquí puedes borrar la cuenta que creaste en Briscas Boricuas al entrar con Google. No hace falta tener la app.</p>
+<h2>Qué se borra</h2>
+<p>Tu récord, tu apodo, tu avatar, tus ajustes y tus sesiones guardados en el servidor del juego. Se borran al momento del servidor en uso y no se pueden recuperar. Las copias de recuperación del proveedor pueden tardar hasta 30 días en desaparecer.</p>
+<h2>Qué no se borra</h2>
+<p>Lo que queda guardado en tu teléfono o navegador, que se quita borrando los datos de la app o del sitio. Tus compras siguen en Google Play. Tu cuenta de Google no cambia.</p>
+<h2>Borrar ahora</h2>
+<p>1. Confirma tu cuenta de Google. 2. Pulsa «Borrar mi cuenta».</p>
+<div id="g"></div>
+<p><button id="b" hidden>Borrar mi cuenta</button></p>
+<p id="n" role="status"></p>
+<h2>Desde el juego o por correo</h2>
+<p>En el juego, abre tu perfil, «Tu cuenta» y «Borrar mi cuenta». Si nada de esto te funciona, escribe a maikelpublicaciones@gmail.com y te ayudaremos.</p>
+<p><a href="privacidad.html">Política de privacidad</a></p>
+</main>
+<script>
+const n=document.getElementById('n'),b=document.getElementById('b');let credencial
+function entrar(r){credencial=r.credential;b.hidden=false;n.textContent='Cuenta confirmada. Todavía no se ha borrado nada.'}
+b.onclick=async()=>{
+ if(!confirm('¿Borrar tu cuenta de Briscas Boricuas? No se puede deshacer.'))return
+ b.disabled=true;n.textContent='Borrando…'
+ try{
+ const r=await fetch('https://briscas-cuentas.enciclopedia-reggaeton.workers.dev/borrar',{method:'POST',body:JSON.stringify({credencial})})
+ if(!r.ok)throw Error()
+ b.hidden=true;n.textContent='Listo. Tu cuenta y sus datos se borraron del servidor.'
+ }catch{n.textContent='No se pudo borrar. Recarga la página e inténtalo de nuevo, o escríbenos.'}
+ b.disabled=false
+}
+const s=document.createElement('script');s.src='https://accounts.google.com/gsi/client'
+s.onload=()=>{google.accounts.id.initialize({client_id:'440167115927-0jtn6jugin9istecr2pd774padaa612u.apps.googleusercontent.com',callback:entrar});google.accounts.id.renderButton(document.getElementById('g'),{theme:'filled_blue',size:'large',shape:'pill',text:'continue_with',locale:'es'})}
+s.onerror=()=>n.textContent='No se pudo cargar el botón de Google. Revisa tu conexión.'
+document.head.append(s)
+</script>
+</body>
+</html>
