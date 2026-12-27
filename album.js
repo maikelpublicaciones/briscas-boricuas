@@ -1,11 +1,11 @@
 // Cartas especiales que se desbloquean una por una gastando puntos. Sin este archivo no sale nada del álbum en el juego.
 // precio: puntos que cuesta cada carta. Cambiarlo aquí no toca las que ya se desbloquearon: cada una guarda lo que costó.
 // cartas: palo_número y nombre. El dibujo va en sabores/<palo_número>.webp. No cambiar una clave ya publicada.
-window.albumEspecial={nombre:'Sabores Boricuas',precio:500,dorso:'sabores/dorso.webp',
- grupos:{espadas:'Frituras',oros:'Platos',copas:'Bebidas',bastos:'Dulces'},
+window.albumEspecial={nombre:'Íconos de la TV Boricua',precio:500,
+ grupos:{espadas:'Espadas',oros:'Oros',copas:'Copas',bastos:'Bastos'},
  cartas:{
-  espadas_01:'Alcapurria',espadas_02:'Chicharrón de Pollo',espadas_03:'Yuca Frita',espadas_04:'Amarillo',espadas_05:'Tostón',espadas_06:'Arañita',espadas_07:'Bolitas de Queso',espadas_10:'Relleno de Papa',espadas_11:'Empanadilla',espadas_12:'Bacalaíto',
-  oros_01:'Lechón',oros_02:'Mondongo',oros_03:'Pollo Guisado',oros_04:'Carne Guisada',oros_05:'Habichuelas Guisadas',oros_06:'Arroz con Pollo',oros_07:'Sancocho',oros_10:'Pastel',oros_11:'Arroz con Gandules',oros_12:'Mofongo',
-  copas_01:'Café',copas_02:'Agua de Coco',copas_03:'Jugo de China',copas_04:'Malta',copas_05:'Jugo de Acerola',copas_06:'Jugo de Tamarindo',copas_07:'Limber',copas_10:'Jugo de Parcha',copas_11:'Piragua',copas_12:'Coquito',
-  bastos_01:'Tembleque',bastos_02:'Brazo Gitano',bastos_03:'Pastelillo de Guayaba',bastos_04:'Mampostial',bastos_05:'Besito de Coco',bastos_06:'Dulce de Coco',bastos_07:'Dulce de Lechosa',bastos_10:'Tres Leches',bastos_11:'Flan',bastos_12:'Arroz con Dulce'
+  espadas_01:'As de espadas',espadas_02:'2 de espadas',espadas_03:'3 de espadas',espadas_04:'4 de espadas',espadas_05:'5 de espadas',espadas_06:'6 de espadas',espadas_07:'7 de espadas',espadas_10:'Nati Primicia',espadas_11:'Inspector Malanga',espadas_12:'Rolando Candela',
+  oros_01:'As de oros',oros_02:'2 de oros',oros_03:'3 de oros',oros_04:'4 de oros',oros_05:'5 de oros',oros_06:'6 de oros',oros_07:'7 de oros',oros_10:'Valeria Montelirio',oros_11:'Madame Lunaria',oros_12:'Baltasar Oropeza',
+  copas_01:'As de copas',copas_02:'2 de copas',copas_03:'3 de copas',copas_04:'4 de copas',copas_05:'5 de copas',copas_06:'6 de copas',copas_07:'7 de copas',copas_10:'Titi Sofrito',copas_11:'Cuca Ventana',copas_12:'Néstor Bohemio',
+  bastos_01:'As de bastos',bastos_02:'2 de bastos',bastos_03:'3 de bastos',bastos_04:'4 de bastos',bastos_05:'5 de bastos',bastos_06:'6 de bastos',bastos_07:'7 de bastos',bastos_10:'Tato Mediodía',bastos_11:'Payaso Quenepo',bastos_12:'Maestro Timbal'
  }}
